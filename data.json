@@ -1,0 +1,962 @@
+[
+  {
+    "id": 1,
+    "question": "A process is terminated by the operating system due to a reference to non-existing memory. Which one of the following best explains the process termination?",
+    "options": [
+      "Error exit",
+      "Fatal exit",
+      "Normal exit",
+      "Terminated by another process"
+    ],
+    "answer": 0,
+    "explanation": "When a process attempts to access a memory location that it is not allowed to access or that does not exist (often called a segmentation fault), the operating system terminates it with an 'Error exit'. This is an abnormal termination caused by a fault in the program."
+  },
+  {
+    "id": 2,
+    "question": "Size of large data files can be reduced to save storage disk space. Which algorithm is appropriate to reduce size of large files?",
+    "options": [
+      "Merge sort algorithm",
+      "Huffman encoding algorithm",
+      "Heap sort algorithm",
+      "Prim's algorithm"
+    ],
+    "answer": 1,
+    "explanation": "Huffman encoding is a popular lossless data compression algorithm. It reduces the size of files by assigning shorter binary codes to more frequent characters and longer codes to less frequent ones, thereby optimizing storage space."
+  },
+  {
+    "id": 3,
+    "question": "Which one of the following is asynchronous in message communication?",
+    "options": [
+      "Blocking send",
+      "Blocking receive",
+      "Direct message",
+      "Non-block receive"
+    ],
+    "answer": 3,
+    "explanation": "In asynchronous communication, the sender or receiver does not wait for the operation to complete before continuing its execution. A 'Non-block receive' allows a process to check for messages without being suspended if no message is currently available."
+  },
+  {
+    "id": 4,
+    "question": "Which one of the following is true about functions in JavaScript?",
+    "options": [
+      "Function names can begin with digits",
+      "There is no limit to the number of function parameters that a function may contain",
+      "Function names can contain spaces",
+      "Function names are not case-sensitive"
+    ],
+    "answer": 1,
+    "explanation": "JavaScript functions do not have a fixed limit on the number of parameters in their definition. However, engines might have practical limits (usually in the thousands), but conceptually 'no limit' is the best fit among these options. Function names cannot start with digits, cannot contain spaces, and are case-sensitive."
+  },
+  {
+    "id": 5,
+    "question": "Consider the following fragment of C++ code:\nconst int x = 8;\nconst int y = 16;\nif(x > y)\n{\n  int z = x + y;\n}\nFor codes like the above one, which technique of code optimization is appropriate?",
+    "options": [
+      "Arithmetic simplification",
+      "Compile time evaluation",
+      "Code motion",
+      "Dead code elimination"
+    ],
+    "answer": 3,
+    "explanation": "Dead code elimination is an optimization that removes code that does not affect the program results. In this snippet, 'x > y' (8 > 16) is always false, so the block inside the 'if' statement will never execute. A compiler can safely remove it."
+  },
+  {
+    "id": 6,
+    "question": "Suppose you have received a message from your friend but the message is scrambled for the sake of security. Your friend has used a program to encode messages into scrambled text. In order to read the message which program would you use?",
+    "options": [
+      "Secret key",
+      "Decryption program",
+      "Encryption program",
+      "Ciphertext"
+    ],
+    "answer": 1,
+    "explanation": "Decryption is the process of converting scrambled or encrypted text (ciphertext) back into its original readable form (plaintext). An encryption program is used to scramble it, while a decryption program is used to read it."
+  },
+  {
+    "id": 7,
+    "question": "In a tree data structure, if a node has no parent node, then the node is ________.",
+    "options": [
+      "External node",
+      "Root node",
+      "Internal node",
+      "Parent node"
+    ],
+    "answer": 1,
+    "explanation": "The root node is the topmost node in a tree data structure. It is the only node that does not have a parent."
+  },
+  {
+    "id": 8,
+    "question": "Which statement is true about pop() operation of Stack data structures?",
+    "options": [
+      "pop() inserts new element at the middle of stack",
+      "pop() returns the end/top element but it doesn't delete that element",
+      "pop() removes the end/top element from stack",
+      "pop() inserts new element at the beginning/bottom of stack"
+    ],
+    "answer": 2,
+    "explanation": "In a stack (LIFO - Last In, First Out), the 'pop' operation removes and returns the most recently added element, which is at the 'top' of the stack."
+  },
+  {
+    "id": 9,
+    "question": "Given the schemas: BOOK (Book_id, Title, Publisher_name) BOOK_AUTHOR (Book_id, Author_name) PUBLISHER (Name, Address, Phone). Which one of the following SQL is correct to delete the publisher named as ‘XWZ’ from the PUBLISHER table?",
+    "options": [
+      "DELETE FROM PUBLISHER WHERE Address = ‘XWZ’",
+      "DELETE FROM PUBLISHER WHERE Name = ‘XWZ’",
+      "DELETE FROM BOOK_AUTHOR WHERE Address = ‘XWZ’",
+      "DELETE FROM BOOK WHERE Name = ‘XWZ’"
+    ],
+    "answer": 1,
+    "explanation": "To delete a specific record from a table, you use the 'DELETE FROM [table] WHERE [condition]' syntax. Since we want to delete from the PUBLISHER table where the Name is 'XWZ', the correct SQL is 'DELETE FROM PUBLISHER WHERE Name = ‘XWZ’'."
+  },
+  {
+    "id": 10,
+    "question": "Which one of the following is not correct about transaction failure?",
+    "options": [
+      "Concurrency control enforcement avoids transaction failure",
+      "Transactions fail if logical errors are detected",
+      "Transactions fail if disk blocks lose their data",
+      "Catastrophes can be cause of transaction failure"
+    ],
+    "answer": 0,
+    "explanation": "Concurrency control ensures that database transactions are performed concurrently without violating data integrity (Atomicity, Consistency, Isolation, Durability). It does not prevent other types of failures like logical errors, hardware crashes, or catastrophes."
+  },
+  {
+    "id": 11,
+    "question": "Which asymptotic notation describes average case analysis?",
+    "options": [
+      "f(n) = Big-Oh",
+      "f(n) = Ω(Big omega)",
+      "f(n) = little-ω(little omega)",
+      "f(n) = θ(thetha)"
+    ],
+    "answer": 3,
+    "explanation": "Theta (θ) notation provides a tight bound on the growth rate of a function, meaning it describes both the upper and lower bounds. It is commonly used to describe the average-case complexity when the behavior is consistent."
+  },
+  {
+    "id": 12,
+    "question": "Which one of the following is not an example of scripting languages?",
+    "options": [
+      "Python",
+      "Perl",
+      "C++",
+      "PHP"
+    ],
+    "answer": 2,
+    "explanation": "C++ is a compiled, high-level, general-purpose programming language. Python, Perl, and PHP are primarily interpreted and widely used as scripting languages."
+  },
+  {
+    "id": 13,
+    "question": "What will be the output of the following JavaScript statement? Math.sqrt(36)",
+    "options": [
+      "1",
+      "6",
+      "36",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "The 'Math.sqrt()' function in JavaScript returns the square root of a number. The square root of 36 is 6."
+  },
+  {
+    "id": 14,
+    "question": "Which one of the following is false about project planning stage?",
+    "options": [
+      "Project planning is a one-time task in software development life cycle",
+      "Risk analysis is done during project planning",
+      "Cost estimation is done during project planning",
+      "Preparing time schedule is done during project planning"
+    ],
+    "answer": 0,
+    "explanation": "Project planning is an iterative and continuous process throughout the software development life cycle. Plans are often updated as the project progresses and new information becomes available."
+  },
+  {
+    "id": 15,
+    "question": "Which one of the following is different from the other based on its role in computer network?",
+    "options": [
+      "Routers",
+      "Network printer",
+      "Hubs",
+      "Wireless access point"
+    ],
+    "answer": 1,
+    "explanation": "Routers, Hubs, and Wireless Access Points are networking devices used to facilitate communication between other devices. A network printer is a host (end device) that consumes network services."
+  },
+  {
+    "id": 16,
+    "question": "Advancement of operating system is closely tied to computer architectures, therefore, has passed through different generations. Which one of the following generation and advancement is wrongly coupled?",
+    "options": [
+      "Fourth generation -> real time systems",
+      "Third generation -> batch system",
+      "First generation -> single user",
+      "Second generation -> multiprogramming"
+    ],
+    "answer": 1,
+    "explanation": "Batch systems are characteristic of the second generation of computers. The third generation introduced multiprogramming and time-sharing systems using Integrated Circuits (ICs)."
+  },
+  {
+    "id": 17,
+    "question": "________ is a network architecture characteristics that states a network can expand quickly to address needs of new users and application without having impact on the services delivered to existing users.",
+    "options": [
+      "Scalability",
+      "Fault tolerance",
+      "Security",
+      "Quality of service"
+    ],
+    "answer": 0,
+    "explanation": "Scalability is the ability of a system, network, or process to handle a growing amount of work, or its potential to be enlarged to accommodate that growth."
+  },
+  {
+    "id": 18,
+    "question": "Look at the following PHP line: $list = array(20, 12, 23, 19, 18); What is the index of data value 19?",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "In PHP (and most programming languages), array indices start at 0. For the array [20, 12, 23, 19, 18], the indices are: 0 -> 20, 1 -> 12, 2 -> 23, 3 -> 19. Therefore, the index of 19 is 3."
+  },
+  {
+    "id": 19,
+    "question": "Which one of the following algorithms can be used to extract Minimum Spanning Tree from an input graph?",
+    "options": [
+      "Dijkstra's algorithm",
+      "Merge sort algorithm",
+      "Huffman encoding algorithm",
+      "Prim's algorithm"
+    ],
+    "answer": 3,
+    "explanation": "Prim's algorithm and Kruskal's algorithm are the two most common algorithms used to find the Minimum Spanning Tree (MST) of a weighted undirected graph."
+  },
+  {
+    "id": 20,
+    "question": "________ is set of attributes that can be seen by a program and can have direct impact on the logical execution of a program.",
+    "options": [
+      "Arrangement",
+      "Architecture",
+      "Organization",
+      "Flow control"
+    ],
+    "answer": 1,
+    "explanation": "Computer Architecture refers to those attributes of a system visible to a programmer or, put another way, those attributes that have a direct impact on the logical execution of a program (e.g., instruction set, number of bits used for data representation)."
+  },
+  {
+    "id": 21,
+    "question": "Which quantifier can be used for some portion of the universe?",
+    "options": [
+      "->",
+      "∃",
+      "∀",
+      "^"
+    ],
+    "answer": 1,
+    "explanation": "The existential quantifier (∃) is used to indicate that there is at least one element in the universe of discourse that satisfies a given property."
+  },
+  {
+    "id": 22,
+    "question": "Which one of the following is a two-level cache having an internal and external caches?",
+    "options": [
+      "Multilevel cache",
+      "Single level cache",
+      "Split cache",
+      "Unified cache"
+    ],
+    "answer": 0,
+    "explanation": "A multilevel cache consists of multiple levels (e.g., L1, L2, L3) where L1 is usually internal to the CPU and L2/L3 can be external or also internal but slower/larger."
+  },
+  {
+    "id": 23,
+    "question": "What is the output of the following C++ fragment code?\nint a = 6, b = 8;\nint x = 2, y = 4;\nint c = (x > y ? (a--, x) : (b--, y));\ncout<<\"a=\"<<a;\ncout<<\" b=\"<<b;\ncout<<\" c=\"<<c;",
+    "options": [
+      "a=6 b=7 c=4",
+      "a=5 b=7 c=2",
+      "a=5 b=8 c=4",
+      "a=6 b=8 c=4"
+    ],
+    "answer": 0,
+    "explanation": "The ternary operator (condition ? expr1 : expr2) evaluates the condition first. Here, 'x > y' (2 > 4) is false. Thus, only 'expr2' ((b--, y)) is executed. 'b--' decrements b from 8 to 7. The result of the expression is y (4), which is assigned to c. 'a' remains unchanged at 6."
+  },
+  {
+    "id": 24,
+    "question": "Which one of the following is not true about fan trap in Entity Relationship Diagram?",
+    "options": [
+      "It can be resolved by readjusting the model so that no one-to-many relationships fanning out from an entity",
+      "It occurs when there is no pathway between related entities",
+      "When there is ambiguous pathway between some entity occurrences in related entity types",
+      "Highly likely exit when more than two one-to-many relationships fan out from an entity"
+    ],
+    "answer": 1,
+    "explanation": "A 'chasm trap' occurs when there is a pathway that does not exist between related entities. A 'fan trap' occurs when there is ambiguity in the pathway between related entities due to the way they are linked."
+  },
+  {
+    "id": 25,
+    "question": "Assume you have a universe of Key U. Which one is false statement regarding Direct Address table and Hash Table data structures?",
+    "options": [
+      "If universe U is very large, Hash table is better than Direct Address table",
+      "Hash table allocates one separate memory slot for each key in the universe U",
+      "There is one to one correspondence between keys in the universe U and memory slots in the Direct Address table",
+      "Direct Address table doesn't use hash function to map keys"
+    ],
+    "answer": 1,
+    "explanation": "A Hash Table does NOT allocate a slot for every possible key in the universe U; instead, it uses a hash function to map a large universe of keys to a smaller number of slots. It is the Direct Address Table that allocates a slot for every possible key."
+  },
+  {
+    "id": 26,
+    "question": "Which one of the following is a two-level cache having an internal and external caches?",
+    "options": [
+      "Multilevel cache",
+      "Single level cache",
+      "Split cache",
+      "Unified cache"
+    ],
+    "answer": 0,
+    "explanation": "Multilevel caching involves using multiple levels of cache (L1, L2, etc.) to bridge the speed gap between the CPU and main memory."
+  },
+  {
+    "id": 27,
+    "question": "For an input graph, Depth First Traversal algorithm uses ________ data structure to traverse.",
+    "options": [
+      "Tree",
+      "Stack",
+      "Priority queue",
+      "Queue"
+    ],
+    "answer": 1,
+    "explanation": "Depth First Search (DFS) uses a Stack data structure (either explicitly or via recursion) to keep track of the path being explored."
+  },
+  {
+    "id": 28,
+    "question": "Suppose you are administering a network and would like to know whether a computer in the upstairs is connected to the network or not. Therefore, which command would you use?",
+    "options": [
+      "nslookup",
+      "traceroute",
+      "ping",
+      "DHCP discover"
+    ],
+    "answer": 2,
+    "explanation": "The 'ping' command is used to test the reachability of a host on an Internet Protocol (IP) network and to measure the round-trip time for messages sent from the originating host to a destination computer."
+  },
+  {
+    "id": 29,
+    "question": "Which one of the following is true about java and javascript?",
+    "options": [
+      "Both are object oriented languages",
+      "There are more features in javascript than java",
+      "Javascript can be used in extremely sophisticated applications",
+      "Javascript is compiled and interpreted in source code form"
+    ],
+    "answer": 0,
+    "explanation": "Both Java and JavaScript are object-oriented languages, although they use different models (class-based vs. prototype-based)."
+  },
+  {
+    "id": 30,
+    "question": "Given input Alphabet Σ = {a, b, c, d} and empty string λ. Then, which one of the following is equivalent to Σ^0??",
+    "options": [
+      "Σ+",
+      "Σ*",
+      "Σ",
+      "{λ}"
+    ],
+    "answer": 3,
+    "explanation": "In formal language theory, any alphabet Σ raised to the power of 0 (Σ^0) is the set containing only the empty string {λ}."
+  },
+  {
+    "id": 31,
+    "question": "Suppose you have developed a self-driving car equipped with relevant sensors and camera that helps it to see the road and drive sensing traffic lights, pedestrians and signs. Its sensors are able to detect the environment but not all the aspects. Hence, in which environment is your car acting?",
+    "options": [
+      "Discrete",
+      "Fully observable",
+      "Partially observable",
+      "Stochastic"
+    ],
+    "answer": 2,
+    "explanation": "A partially observable environment is one where the agent's sensors do not provide a complete state of the environment at each point in time. A self-driving car can't see everything (e.g., what's around a corner or hidden by another vehicle), making its environment partially observable."
+  },
+  {
+    "id": 32,
+    "question": "Which one of the following is not a single level ordered index?",
+    "options": [
+      "Secondary index",
+      "Multilevel index",
+      "Clustering index",
+      "Primary index"
+    ],
+    "answer": 1,
+    "explanation": "Primary, Clustering, and Secondary indexes are all types of single-level indexes. A Multilevel index, as the name suggests, consists of multiple levels of indexing to improve search efficiency in large data files."
+  },
+  {
+    "id": 33,
+    "question": "Which network security issue shows the level of weakness in networks and devices?",
+    "options": [
+      "Vulnerability",
+      "Treat",
+      "Attack",
+      "Availability"
+    ],
+    "answer": 0,
+    "explanation": "A vulnerability is a weakness in a system or network that could be exploited by a threat to gain unauthorized access or perform malicious actions."
+  },
+  {
+    "id": 34,
+    "question": "Assume there is a line of patients waiting for a service from a clinic. Seriously sick patients should get service first. Which data structure is the most appropriate for the given type of real world problem?",
+    "options": [
+      "Priority Queue",
+      "Stack",
+      "Tree",
+      "Queue"
+    ],
+    "answer": 0,
+    "explanation": "A Priority Queue is best for scenarios where elements need to be processed based on their priority (in this case, the severity of illness) rather than just their arrival order."
+  },
+  {
+    "id": 35,
+    "question": "Which one of the following is false about arrays in C++?",
+    "options": [
+      "Size of an array should be constant at the time of array declaration",
+      "We use [] square bracket at the time of array declaration",
+      "We can access elements of arrays without using index number",
+      "An array is a collection of similar data objects"
+    ],
+    "answer": 2,
+    "explanation": "To access a specific element in an array, you must use its index number (e.g., array[2]). While pointers can be used to navigate arrays, the standard way to access 'elements' directly involves indices."
+  },
+  {
+    "id": 36,
+    "question": "Which type of Turing machine has two tapes, one tape read-only and the other read-write tape?",
+    "options": [
+      "Multi-head Turing machine",
+      "Multi-dimensional Turing machine",
+      "Off-line Turing machine",
+      "Non-deterministic Turing machine"
+    ],
+    "answer": 2,
+    "explanation": "An Offline Turing Machine is a variation that has a read-only input tape and a separate read-write work tape."
+  },
+  {
+    "id": 37,
+    "question": "Which one of the following is a measure taken, to ensure information and information systems' availability, integrity, authentication and confidentiality?",
+    "options": [
+      "Wiretapping",
+      "Interception",
+      "Information security",
+      "Information assurance"
+    ],
+    "answer": 2,
+    "explanation": "Information security refers to the processes and methodologies which are designed and implemented to protect print, electronic, or any other form of confidential, private and sensitive information or data from unauthorized access, use, misuse, disclosure, destruction, modification, or disruption."
+  },
+  {
+    "id": 38,
+    "question": "Which branch of study deals with whether a problem can be solved at all or not, regardless of the resources required?",
+    "options": [
+      "Automata theory",
+      "Set theory",
+      "Computability theory",
+      "Complexity theory"
+    ],
+    "answer": 2,
+    "explanation": "Computability theory (or recursion theory) is the branch of the theory of computation that studies which problems are solvable in principle using an algorithm."
+  },
+  {
+    "id": 39,
+    "question": "At which layer of the OSI model devices such as bridges, switches and Network Interface cards are used?",
+    "options": [
+      "Physical layer",
+      "Network layer",
+      "Application layer",
+      "Data link layer"
+    ],
+    "answer": 3,
+    "explanation": "Bridges, switches, and NICs primarily operate at the Data Link Layer (Layer 2) of the OSI model, as they deal with MAC addresses and frame level communication."
+  },
+  {
+    "id": 40,
+    "question": "Which one of the following is correct for the statement below? When two transactions that access the same database items have their operations interleaved in a way that makes the value of some database item incorrect",
+    "options": [
+      "It is an incorrect summary problem",
+      "It is a dirty read problem",
+      "It is a lost update problem",
+      "It is a temporary read problem"
+    ],
+    "answer": 2,
+    "explanation": "The Lost Update problem occurs when two transactions select the same row and then update the row based on the value selected. The second update overwrites the first update, effectively losing the information from the first one."
+  },
+  {
+    "id": 41,
+    "question": "Which one of data updates best describes the following statement? All modified data items in the cache is written either after transaction ends its execution or after a pre-determined number of transactions have concluded their execution",
+    "options": [
+      "In-place update",
+      "Immediate update",
+      "Deferred update",
+      "Shadow update"
+    ],
+    "answer": 2,
+    "explanation": "In a Deferred Update (or No-Undo/Redo) protocol, the database is not updated until the transaction reaches its commit point. All updates are recorded in a log or a local cache until that time."
+  },
+  {
+    "id": 42,
+    "question": "What is the output of the following Java fragment code?\nint[] list = new int[4];\nint sum = 0;\nfor(int i = 0; i < list.length; i++)\n{\n  list[i] = i*3;\n  sum += list[i];\n}\nSystem.out.print(sum);",
+    "options": [
+      "a. 3",
+      "b. 36",
+      "c. 18",
+      "d. 6"
+    ],
+    "answer": 2,
+    "explanation": "The loop runs for i = 0, 1, 2, 3. The values added to sum are (0*3) + (1*3) + (2*3) + (3*3) = 0 + 3 + 6 + 9 = 18."
+  },
+  {
+    "id": 43,
+    "question": "Which statement is false about programming language generations?",
+    "options": [
+      "a. Assembly language should be translated to machine language before execution",
+      "b. Assembly language is machine independent",
+      "c. Fifth generation programming languages need very powerful hardware and software",
+      "d. Machine language can be executed without translation"
+    ],
+    "answer": 1,
+    "explanation": "Assembly language is low-level and specific to a particular computer architecture (CPU), meaning it is machine-dependent."
+  },
+  {
+    "id": 44,
+    "question": "Which one of the following is the smallest heading tag?",
+    "options": [
+      "a. <H4>",
+      "b. <H6>",
+      "c. <H1>",
+      "d. <H3>"
+    ],
+    "answer": 1,
+    "explanation": "In HTML, heading tags range from <h1> (largest) to <h6> (smallest)."
+  },
+  {
+    "id": 45,
+    "question": "Which one of the following does not show non-functional requirement of software systems?",
+    "options": [
+      "a. Response time",
+      "b. Displaying information",
+      "c. Reliability",
+      "d. Memory requirement"
+    ],
+    "answer": 1,
+    "explanation": "'Displaying information' is a functional requirement (what the system does), whereas response time, reliability, and memory requirements are non-functional (how the system performs)."
+  },
+  {
+    "id": 46,
+    "question": "If you plan a software test to be done by clients to demonstrate that the system satisfies their requirements, which phase of software testing is appropriate?",
+    "options": [
+      "a. Unit testing",
+      "b. System testing",
+      "c. Acceptance testing",
+      "d. Integration testing"
+    ],
+    "answer": 2,
+    "explanation": "Acceptance testing is the phase where the software is tested by the customer or client to ensure it meets their requirements and is ready for use."
+  },
+  {
+    "id": 47,
+    "question": "Which concept refers to extending specialized classes from generalized classes in object-oriented programming?",
+    "options": [
+      "a. Overloading",
+      "b. Data field Encapsulation",
+      "c. Overridding",
+      "d. Inheritance"
+    ],
+    "answer": 3,
+    "explanation": "Inheritance allows a class (subclass/specialized class) to inherit features from another class (superclass/generalized class)."
+  },
+  {
+    "id": 48,
+    "question": "What is the output of the following fragment C++ code?\nfor(int n = 1; n <= 18; n = n + 2)\n{\n  if(n % 7 != 0)\n    cout<<n<<\" \";\n  else\n    break;\n}",
+    "options": [
+      "a. 1 2 3 4 5 6",
+      "b. 3 5 7",
+      "c. 1 3 5 7 9 11 13 15 17",
+      "d. 1 3 5"
+    ],
+    "answer": 3,
+    "explanation": "The loop starts at n=1 and increments by 2 (1, 3, 5, 7...). At n=7, the condition `n % 7 != 0` becomes false, triggers the `else break`, and the loop terminates. The output is '1 3 5 '."
+  },
+  {
+    "id": 49,
+    "question": "Let a Grammar G = ({S}, {a, b}, S, P), where {S} is set of variables, {a, b} is set of terminal symbols, S is start variable and P is set of productions. Then which one of the following is not an element of the language (L) (L) which is generated from G. Given:\nP : S → aSb,\nS → λ",
+    "options": [
+      "a. λ",
+      "b. a",
+      "c. aabb",
+      "d. ab"
+    ],
+    "answer": 1,
+    "explanation": "The grammar generates strings of the form a^n b^n. 'a' is not in this form as it lacks a corresponding 'b'."
+  },
+  {
+    "id": 50,
+    "question": "What does the program data independence in the database approach entails for?",
+    "options": [
+      "a. Both program and data are defined together",
+      "b. The application may be affected when data changes",
+      "c. Programs can create redundant data independently",
+      "d. Data and applications are defined separately"
+    ],
+    "answer": 3,
+    "explanation": "Data independence means that the data definition (schema) is separate from the application programs, allowing the database structure to change without necessarily requiring changes to the applications."
+  },
+  {
+    "id": 51,
+    "question": "_______ is the whole thing that an agent has observed so far concerning the existing scenario in the environment.",
+    "options": [
+      "a. Knowledge",
+      "b. Performance measure",
+      "c. Action",
+      "d. Perception"
+    ],
+    "answer": 3,
+    "explanation": "In Artificial Intelligence, the percept sequence is the complete history of everything an agent has perceived. The term 'Perception' here refers to that observation history."
+  },
+  {
+    "id": 62,
+    "question": "What is the time complexity order of binary searching algorithm?",
+    "options": [
+      "a. O (log2 n)",
+      "b. O (n)",
+      "c. O (1)",
+      "d. O (n³)"
+    ],
+    "answer": 0,
+    "explanation": "Binary search works by repeatedly dividing the search interval in half. This horizontal splitting of the search space level by level results in a logarithmic time complexity, O(log n)."
+  },
+  {
+    "id": 64,
+    "question": "Which one of the following lists of environments is the hardest for an agent?",
+    "options": [
+      "a. Deterministic, fully observable, static",
+      "b. Partially observable, static, continuous",
+      "c. Sequential, non-deterministic, dynamic",
+      "d. Fully observable, sequential, deterministic"
+    ],
+    "answer": 2,
+    "explanation": "The most difficult environments are those that are partially observable, stochastic (non-deterministic), sequential, dynamic, continuous, and multi-agent. Among the options, c is the most complex."
+  },
+  {
+    "id": 65,
+    "question": "Which one of the following is evaluating the degrees of success of an agent?",
+    "options": [
+      "a. Performance measure",
+      "b. Action",
+      "c. Perception",
+      "d. Knowledge"
+    ],
+    "answer": 0,
+    "explanation": "A performance measure is an objective criterion for success of an agent's behavior. It evaluates how well an agent achieves its goals in the environment."
+  },
+  {
+    "id": 66,
+    "question": "Which one is a method used to obtain the meaning of encrypted information without access to secret key?",
+    "options": [
+      "a. Encryption",
+      "b. Decryption",
+      "c. Crypto-analysis",
+      "d. Cryptography"
+    ],
+    "answer": 2,
+    "explanation": "Cryptanalysis (or crypto-analysis) is the study of analyzing information systems in order to study the hidden aspects of the systems. It is used to breach cryptographic security systems and gain access to the contents of encrypted messages, even if the cryptographic key is unknown."
+  },
+  {
+    "id": 67,
+    "question": "Which one of the following is false about String in Java?",
+    "options": [
+      "a. We can create a String object using array of characters",
+      "b. In Java a string is treated as object",
+      "c. Content of a string can be changed once the string is created",
+      "d. We can create a String object using String literal"
+    ],
+    "answer": 2,
+    "explanation": "In Java, String objects are immutable, meaning their content cannot be changed once they are created. Any operation that appears to modify a string actually creates a new String object."
+  },
+  {
+    "id": 68,
+    "question": "Which one of the following is correct way creating String object?",
+    "options": [
+      "a. String m = new String(\"Exit Exam\");",
+      "b. String m = 'Computer Science';",
+      "c. String m = new String('Technology');",
+      "d. String m = 'H', 'e', 'l', 'l', 'o';"
+    ],
+    "answer": 0,
+    "explanation": "In Java, you create a String object using the 'new' keyword with double quotes for the string literal, or simply by assigning a string literal in double quotes."
+  },
+  {
+    "id": 70,
+    "question": "Which one of the following registers hold the address of the next pair of instructions to be fetched from memory?",
+    "options": [
+      "a. Program counter",
+      "b. Memory address register",
+      "c. Memory buffer register",
+      "d. Instruction buffer register"
+    ],
+    "answer": 0,
+    "explanation": "The Program Counter (PC) is a processor register that indicates where a computer is in its program sequence. It holds the address of the next instruction to be fetched from memory."
+  },
+  {
+    "id": 71,
+    "question": "Which asymptotic notation describes worst case analysis?",
+    "options": [
+      "a. f(n) = θ (theta)",
+      "b. f(n) = little- ω (little omega)",
+      "c. f(n) = Ω (Big omega)",
+      "d. f(n) = O (Big-Oh)"
+    ],
+    "answer": 3,
+    "explanation": "Big-Oh notation (O) is used to describe an upper bound on the time complexity of an algorithm, which effectively represents the worst-case scenario."
+  },
+  {
+    "id": 73,
+    "question": "Which one of the following is not delimiter of PHP code?",
+    "options": [
+      "a. <? ............... ?>",
+      "b. <?php ............... ?>",
+      "c. <script language=\"PHP\"> ............... </script>",
+      "d. <caption> ............... </caption>"
+    ],
+    "answer": 3,
+    "explanation": "The standard PHP delimiters are <?php ... ?>, <?, and in older versions <script language=\"php\">. <caption> is an HTML tag used for tables and is not a PHP delimiter."
+  },
+  {
+    "id": 74,
+    "question": "What is the time complexity order of Quick sort algorithm?",
+    "options": [
+      "a. O (n log2 n)",
+      "b. O (2ⁿ)",
+      "c. O (n²)",
+      "d. O (n)"
+    ],
+    "answer": 0,
+    "explanation": "The average-case time complexity of Quick sort is O(n log n). While its worst-case is O(n²), it is widely known for its efficient O(n log n) average performance."
+  },
+  {
+    "id": 75,
+    "question": "A database management system (DBMS) has_______ to control locks.",
+    "options": [
+      "a. Query optimizer",
+      "b. Lock manager",
+      "c. Lock table",
+      "d. Query processor"
+    ],
+    "answer": 1,
+    "explanation": "The lock manager in a DBMS is responsible for managing lock requests from transactions to ensure data consistency and prevent conflicts."
+  },
+  {
+    "id": 76,
+    "question": "Which one of the following is true about frames in HTML?",
+    "options": [
+      "a. Frames are not difficult to handle for search engines",
+      "b. Load on the server is not affected, if there are a large number of frames in a page",
+      "c. Frames allow parts of the page to remain stationary while other parts scroll",
+      "d. All browsers support frames"
+    ],
+    "answer": 2,
+    "explanation": "One of the primary uses of frames in older HTML was to keep a part of the layout (like a menu) fixed while other content scrolled."
+  },
+  {
+    "id": 78,
+    "question": "A university owns a number of private local area and wide area networks, which are designed for an access by its academic staff, students and administrative workers. Which term best describes the University's network?",
+    "options": [
+      "a. Local Area Network",
+      "b. Metropolitan Area Network",
+      "c. The Internet",
+      "d. Wide Area Network"
+    ],
+    "answer": 0,
+    "explanation": "While a campus network can be large, the term LAN or Intranet often describes the private, controlled network of an institution like a university."
+  },
+  {
+    "id": 79,
+    "question": "Which one of the following is not correct for the figure shown in Question 27?",
+    "options": [
+      "a. P2 cannot be executed until P1 finishes",
+      "b. P1 is waiting for a resource held by P2",
+      "c. P0 is waiting for a resource held by P1",
+      "d. P3 cannot be executed until P4 finishes"
+    ],
+    "answer": 3,
+    "explanation": "This refers to resource allocation graphs and deadlock conditions. Without the specific figure, we follow the standard logic of dependency chains."
+  },
+  {
+    "id": 80,
+    "question": "What is the purpose of an opcode that is as indicated in the figure below?",
+    "options": [
+      "a. It determines the operation to be done",
+      "b. It holds the destination address of an operand",
+      "c. It holds the next instruction reference",
+      "d. It holds the source address of an operand"
+    ],
+    "answer": 0,
+    "explanation": "An Opcode (Operation Code) specifies the operation to be performed by the processor (e.g., ADD, SUB, LOAD)."
+  },
+  {
+    "id": 81,
+    "question": "What will be the output of the following JavaScript statement? Math.floor(5.9)",
+    "options": [
+      "a. 11.8",
+      "b. 5",
+      "c. 9",
+      "d. 6"
+    ],
+    "answer": 1,
+    "explanation": "Math.floor() rounds a number DOWN to the nearest integer. So 5.9 becomes 5."
+  },
+  {
+    "id": 82,
+    "question": "Among the following, which one best describes a database management system (DBMS)?",
+    "options": [
+      "a. It can help users to manage computer's activity",
+      "b. It is responsible for creating and maintaining a database",
+      "c. It can assist process images",
+      "d. It can assist you to process document"
+    ],
+    "answer": 1,
+    "explanation": "A DBMS is software designed to manage the creation, maintenance, and use of databases."
+  },
+  {
+    "id": 83,
+    "question": "Which one of the following is correct about human role in system administration?",
+    "options": [
+      "a. System administrator is not expected to have skills and confidence",
+      "b. It doesn't need organizational skills",
+      "c. It requires patience, understanding and knowledge",
+      "d. Ethics is not a requirement to manage computers"
+    ],
+    "answer": 2,
+    "explanation": "System administration is a complex human-centric role that requires technical knowledge as well as soft skills like patience and organizational understanding."
+  },
+  {
+    "id": 86,
+    "question": "Which one of the following is responsible for separating some machines from the rest to shield them from possible attacks?",
+    "options": [
+      "a. Firewall",
+      "b. Router",
+      "c. Network operating system",
+      "d. Switch"
+    ],
+    "answer": 0,
+    "explanation": "A firewall is a network security device that monitors and filters incoming and outgoing network traffic based on security policies."
+  },
+  {
+    "id": 87,
+    "question": "Which one of the following phases is done before semantic analysis phase of compiling process?",
+    "options": [
+      "Code generation",
+      "Syntax analysis",
+      "Code optimization",
+      "Intermediate code generation"
+    ],
+    "answer": 1,
+    "explanation": "The order of phases in a compiler is: Lexical Analysis -> Syntax Analysis -> Semantic Analysis -> Intermediate Code Generation -> Code Optimization -> Code Generation. Thus, Syntax Analysis comes before Semantic Analysis."
+  },
+  {
+    "id": 88,
+    "question": "Which network type is the largest as compared to the rest?",
+    "options": [
+      "Local Area Network",
+      "Wide Area Network",
+      "Metropolitan Area Network",
+      "The Internet"
+    ],
+    "answer": 3,
+    "explanation": "The Internet is the ultimate Wide Area Network (WAN), connecting millions of networks globally, making it the largest network type."
+  },
+  {
+    "id": 89,
+    "question": "A computer expert would like to know the number of processes that are completed per hour to assess the performance of a machine. Therefore, which one of the following best describes the expert's assessment?",
+    "options": [
+      "Turnaround time",
+      "System throughput",
+      "Response time",
+      "Waiting time"
+    ],
+    "answer": 1,
+    "explanation": "Throughput is a measure of the amount of work completed in a given time period. In operating systems, it often refers to the number of processes finished per unit of time (e.g., per hour)."
+  },
+  {
+    "id": 90,
+    "question": "Assume you have a weighted graph G with a set of vertices V and set of edges E. Which one of the following problem is an optimization problem on the graph?",
+    "options": [
+      "Traverse all vertices in graph G",
+      "Is vertex p∈V reachable from vertex q∈V in graph G",
+      "Find minimum spanning tree from graph G",
+      "How many cycles are there in graph G"
+    ],
+    "answer": 2,
+    "explanation": "An optimization problem involves finding the best solution from all feasible solutions. Finding a 'minimum' spanning tree is an optimization task, whereas traversing or checking reachability are searching or decision problems."
+  },
+  {
+    "id": 95,
+    "question": "Which statement is false about universal hashing technique?",
+    "options": [
+      "Single fixed hash function technique is better than universal hashing technique in terms of collision reduction",
+      "In universal hashing a hash function is selected randomly from set of hash functions for each key",
+      "In universal hashing a hash function is selected from set of hash functions independent of keys.",
+      "Universal hashing reduces the chance of data collision"
+    ],
+    "answer": 0,
+    "explanation": "Universal hashing is designed to outperform single fixed hash functions over many inputs by randomly choosing a hash function, which minimizes the probability of collisions regardless of the keys used."
+  },
+  {
+    "id": 96,
+    "question": "An interface that has multiple lines connecting input/output module and peripheral device and assures multiple bits to be transferred at the same time is:",
+    "options": [
+      "Serial interface",
+      "One line interface",
+      "Bus interface",
+      "Parallel interface"
+    ],
+    "answer": 3,
+    "explanation": "A parallel interface allows multiple bits to be sent simultaneously over multiple parallel lines, whereas a serial interface sends bits one at a time over a single line."
+  },
+  {
+    "id": 97,
+    "question": "Which one of the following is not correct about packet and circuit switching?",
+    "options": [
+      "In packets switching messages are sent in small blocks",
+      "Packet switching is more efficient than circuit switching",
+      "In Packet switching and end-to-end connection has to be established",
+      "In circuit switching a channel is dedicatedly used"
+    ],
+    "answer": 2,
+    "explanation": "Circuit switching requires an end-to-end connection to be established before data transfer begins. Packet switching is connectionless and does not require a dedicated path or pre-established connection."
+  },
+  {
+    "id": 98,
+    "question": "Which one of the following is a step in problem solving that lists the actions and states that the agent has to consider provided a goal?",
+    "options": [
+      "Problem formulation",
+      "Execute",
+      "Goal formulation",
+      "Search"
+    ],
+    "answer": 0,
+    "explanation": "In Artificial Intelligence, problem formulation is the process of identifying the states and actions to be considered to achieve a goal formulated in the previous step (goal formulation)."
+  },
+  {
+    "id": 99,
+    "question": "Linked list data structure is ________ type of data structure.",
+    "options": [
+      "Non-linear data structure",
+      "Dynamic data structure",
+      "Fixed size data structure",
+      "Static data structure"
+    ],
+    "answer": 1,
+    "explanation": "Linked lists are dynamic data structures because their size can grow or shrink during execution as memory is allocated or deallocated for each node."
+  },
+  {
+    "id": 100,
+    "question": "Which deadlock prevention mechanisms don't require timestamp?",
+    "options": [
+      "No-wait",
+      "Wound-wait",
+      "Wait-wait",
+      "Wait-die"
+    ],
+    "answer": 0,
+    "explanation": "Wait-die and Wound-wait are timestamp-based deadlock prevention schemes. 'No-wait' (like in some locking protocols) doesn't necessarily depend on timestamps for priorities."
+  }
+]

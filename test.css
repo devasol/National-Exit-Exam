@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: antiquewhite;
+}
+
+.ul {
+  background-color: rgb(198, 138, 138);
+}
+
+#ol {
+  background-color: cadetblue;
+}

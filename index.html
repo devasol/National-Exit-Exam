@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethiopian Exit Exam Prep | CS 2023</title>
+    <meta name="description" content="Interactive preparation platform for the 2023 National Exit Exam. Practice questions with detailed explanations.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>MoEEE Prep</h1>
+                <p>Computer Science 2023</p>
+                <div id="timer-container" class="timer-container">
+                    <i class="fas fa-clock"></i>
+                    <span id="exam-timer">00:00:00</span>
+                </div>
+            </div>
+            <div class="nav-grid-container">
+                <div id="nav-grid" class="nav-grid">
+                    <!-- Nav items will be generated here -->
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Progress</span>
+                        <span id="progress-text" class="stat-value">0/0</span>
+                    </div>
+                </div>
+                <button id="theme-toggle" class="btn btn-secondary">Toggle Theme</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar" style="width: 0%"></div>
+                </div>
+            </header>
+
+            <section id="quiz-section" class="quiz-section">
+                <!-- ... existing question card ... -->
+                <div id="question-card" class="question-card fade-in">
+                    <div class="question-meta">
+                        <span id="question-id" class="badge">Question 1</span>
+                        <span id="category-badge" class="badge badge-outline">General CS</span>
+                    </div>
+                    
+                    <h2 id="question-text" class="question-text">
+                        Loading question...
+                    </h2>
+
+                    <div id="options-container" class="options-grid">
+                        <!-- Options will be generated here -->
+                    </div>
+
+                    <div id="feedback-container" class="feedback-container hidden">
+                        <div class="feedback-header">
+                            <span id="feedback-icon" class="icon"></span>
+                            <h3 id="feedback-title">Correct!</h3>
+                        </div>
+                        <p id="explanation-text" class="explanation-text"></p>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button id="prev-btn" class="btn btn-outline" disabled>Previous</button>
+                        <button id="next-btn" class="btn btn-primary">Next Question</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="results-section" class="results-section hidden">
+                <div class="results-card fade-in">
+                    <div class="results-header">
+                        <div class="result-icon-container">
+                            <span id="result-emoji" class="result-emoji">🎓</span>
+                        </div>
+                        <h2 id="result-status-title">Quiz Completed!</h2>
+                        <p id="result-message" class="result-message">Here's how you performed today.</p>
+                    </div>
+
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="score-percent">0%</span>
+                            <span class="score-label">Accuracy</span>
+                        </div>
+                        <div class="score-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Total Questions</span>
+                                <span id="total-questions-stat" class="detail-value">0</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Correct Answers</span>
+                                <span id="correct-answers-stat" class="detail-value">0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-actions">
+                        <button id="restart-btn" class="btn btn-primary">Try Again</button>
+                        <button id="review-btn" class="btn btn-outline">Review Answers</button>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="app-footer">
+                <div class="footer-content">
+                    <p class="footer-text">Space curated by <strong>Dawit</strong></p>
+                    <div class="social-links">
+                        <a href="https://github.com/devasol" target="_blank" class="social-icon" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/dawit-solomon-t/" target="_blank" class="social-icon" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:dawit8908@gmail.com" class="social-icon" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
